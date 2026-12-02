@@ -2,7 +2,7 @@
 date: 2026-03-12
 name: fregean-frontmatter
 topic: frontmatter as Fregean secondary intension; predicate-as-key pattern; merging philosophical and schema files
-type: slop
+type: note
 ---
 ## The Org-roam antecedent
 
